@@ -12,6 +12,33 @@ Generic chat invents numbers, buries red flags, and drifts into soft advice. Thi
 
 ---
 
+## About
+
+**MF Factsheet Reader** is an [Agent Skill](https://github.com/vercel-labs/skills) that turns an Indian **mutual fund factsheet** (or SID / portfolio disclosure) into plain facts on **cost, risk, holdings and overlap** — without ranking funds or saying invest / switch / redeem.
+
+### Problem it solves
+Models invent TER caps, mix BER and TER, or pick a “best fund.” This skill uses the document’s own fee terms, states the factsheet month, compares like-with-like (benchmark and SEBI category), and keeps past returns from sounding like a forecast.
+
+### What this repo is
+- One runnable skill: [`skills/mf-factsheet-reader/SKILL.md`](./skills/mf-factsheet-reader/SKILL.md)
+- Plain-language explanations of cost and holdings; overlap math when comparing funds you attach
+- Worked example under [`examples/`](./examples/)
+- Shared Market Skills rules in [`shared/`](./shared/)
+
+### Who it is for
+Learners reading Indian MF documents with an agent. Educational only. Mutual fund investments are subject to market risks; read all scheme-related documents carefully. Author is not a SEBI-registered IA or RA. Personal project — not related to any employer.
+
+### What you should attach
+The AMC / AMFI factsheet (or SID/KIM / portfolio disclosure). If you only name a fund, the skill should fetch the latest official sheet or ask for it.
+
+### Install
+```bash
+npx skills add VitruvianBrain/mf-factsheet-reader
+```
+Then restart the agent, attach the factsheet, and run `/mf-factsheet-reader`.
+
+Part of the **Market Skills** set (six separate repos, same standard). See sibling links below.
+
 ## What you give / what you get
 
 | Give it | You get |
