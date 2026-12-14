@@ -1,0 +1,19 @@
+{
+  "name": "mf-factsheet-reader",
+  "version": "0.2.0",
+  "description": "Turn an Indian mutual fund factsheet into plain facts on cost, risk, holdings and overlap \u2014 no invest/switch/redeem calls.",
+  "author": {
+    "name": "Abhilash Rathod"
+  },
+  "homepage": "https://github.com/VitruvianBrain/mf-factsheet-reader#readme",
+  "repository": "https://github.com/VitruvianBrain/mf-factsheet-reader",
+  "license": "MIT",
+  "keywords": [
+    "india",
+    "markets",
+    "sebi",
+    "skills",
+    "compliance",
+    "mf-factsheet-reader"
+  ]
+}
